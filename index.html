@@ -4,19 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HS Web Studio — Portfólio</title>
-<meta name="claude:search" content="Portfólio de uma página de um desenvolvedor de sites e apps sob medida em Florianópolis. Mostra sites publicados com link, apps com inteligência artificial e sistemas, com filtro por tipo, serviços, processo de trabalho e contato por WhatsApp e e-mail. Visual azul-marinho com verde-menta, ilustrações de navegador e celular. Também chamado de site de apresentação, landing page ou vitrine de projetos.">
-<meta name="description" content="Sites, apps e sistemas sob medida em Florianópolis. Conheça os projetos de Heitor Senigalia e peça um orçamento.">
+<meta name="claude:search" content="Portfólio de uma página de um desenvolvedor de sites e apps sob medida em Florianópolis. Destaca um app próprio de segurança do trabalho com tour interativo de telas reais, sites publicados com prévia ao vivo em janela de computador e celular, projetos com filtro, serviços, processo e contato por WhatsApp. Visual azul-marinho com verde-menta. Também chamado de vitrine de projetos, landing page ou site de apresentação.">
+<meta name="description" content="Sites, apps e sistemas sob medida em Florianópolis. Conheça o SST Smart e os projetos de Heitor Senigalia e peça um orçamento.">
 <meta property="og:title" content="HS Web Studio — Sites e apps sob medida">
 <meta property="og:description" content="Conheça os projetos de Heitor Senigalia e peça um orçamento pelo WhatsApp.">
 <meta name="theme-color" content="#0E1B2C">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: confiante e próximo — um estúdio pequeno que entrega.
-   IDEA: vitrine de estúdio — cada projeto aparece como uma tela pronta.
-   PICTURE: navegador + celular no herói; cada projeto com sua própria prévia ilustrada.
-   COLOUR/TYPE: azul-marinho dominante, menta de acento, azul e laranja por categoria; Space Grotesk + Inter.
-   LAYOUT: faixas cheias alternando escuro/claro; colunas que empilham abaixo de 820px. */
 :root{color-scheme:light dark;--bg:light-dark(#F6F8FB,#0B1624);--ink:light-dark(#0E1B2C,#EEF3F8);--soft:light-dark(#4A5B70,#A9B6C6);--card:light-dark(#FFFFFF,#13243A);--line:light-dark(#DCE3EC,#22395A);--navy:#0E1B2C;--mint:#3DDC97;--mintink:light-dark(#0B7A4B,#3DDC97);--blue:light-dark(#1F6FB8,#7CC4FF);--orange:light-dark(#A85800,#FFB86B)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -26,14 +21,17 @@ h2{font-size:clamp(30px,4vw,46px)}
 a{color:var(--mintink)}
 .wrap{max-width:1200px;margin:0 auto}
 .band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:14px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s,border-color .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:14px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s,border-color .15s}
 .btn:hover{transform:translateY(-2px)}
 .btn svg{width:20px;height:20px;flex:none}
 a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .b1{background:var(--mint);color:var(--navy)}.b1:hover{background:#6BE8B1}
+.kick{font-size:14px;font-weight:600;letter-spacing:.02em}
 html{scroll-padding-top:80px;scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
@@ -46,25 +44,25 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
 .top nav a{color:#C9D3DF;text-decoration:none;padding:10px 12px;border-radius:10px;font-size:15px}
 .top nav a:hover{color:#fff;background:#ffffff14}
 .top nav a.cta{background:var(--mint);color:var(--navy);font-weight:600;margin-left:6px}
-@media(max-width:760px){.top nav a:not(.cta){display:none}}
+@media(max-width:820px){.top nav a:not(.cta){display:none}}
 </style>
 <header class="top">
   <div class="wrap">
     <a class="logo" href="#inicio"><b>HS</b>HS Web Studio</a>
     <nav aria-label="Seções">
-      <a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="#processo">Como trabalho</a><a class="cta js-wa" href="#contato">Orçamento</a>
+      <a href="#sst-smart">SST Smart</a><a href="#no-ar">Sites no ar</a><a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a class="cta js-wa" href="#contato">Orçamento</a>
     </nav>
   </div>
 </header>
 
 <style>
-.hero{background:radial-gradient(900px 500px at 85% 20%,#1B3A5E 0%,transparent 60%),var(--navy);color:#EEF3F8;padding-bottom:clamp(56px,8vw,110px)}
+.hero{background:radial-gradient(900px 500px at 85% 20%,#1B3A5E 0%,transparent 60%),var(--navy);color:#EEF3F8;padding-bottom:0}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
 .hero h1{font-size:clamp(40px,6vw,68px);letter-spacing:-.02em}
 .hero h1 em{font-style:normal;color:var(--mint)}
 .hero p{font-size:19px;color:#C9D3DF;max-width:32em;margin:22px 0 30px}
 .acts{display:flex;gap:12px;flex-wrap:wrap}
-.b2{border-color:#3A5677;color:#fff}.b2:hover{border-color:var(--mint)}
+.b2{border-color:#3A5677;color:#fff;background:transparent}.b2:hover{border-color:var(--mint)}
 .who{display:inline-flex;gap:10px;align-items:center;margin-bottom:24px;color:#C9D3DF;font-size:15px;background:#ffffff0d;border:1px solid #ffffff1a;padding:8px 14px;border-radius:999px}
 .who i{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 5px #3DDC9733}
 .facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;padding-top:24px;border-top:1px solid #ffffff1a}
@@ -75,6 +73,10 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
 .hfig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .float{animation:fl 6s ease-in-out infinite}.float2{animation:fl 6s ease-in-out -3s infinite}
 @keyframes fl{50%{transform:translateY(-10px)}}
+.marq{margin-top:clamp(40px,6vw,72px);border-top:1px solid #ffffff14;overflow:hidden;padding:18px 0;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marq div{display:flex;gap:44px;width:max-content;animation:mq 38s linear infinite;color:#7E91A8;font:600 15px Inter,sans-serif;white-space:nowrap}
+.marq span::before{content:"◆";color:var(--mint);margin-right:12px;font-size:10px;vertical-align:2px}
+@keyframes mq{to{transform:translateX(-50%)}}
 @media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hfig{max-width:520px;width:100%;justify-self:center}}
 </style>
 <section class="band hero" id="inicio">
@@ -85,12 +87,12 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
       <p>Crio sites que vendem, apps com inteligência artificial e sistemas que acabam com a papelada e a planilha solta. Você aprova uma prévia antes de qualquer linha de código.</p>
       <div class="acts">
         <a class="btn b1 js-wa" href="#contato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Pedir orçamento</a>
-        <a class="btn b2" href="#projetos">Ver projetos</a>
+        <a class="btn b2" href="#sst-smart">Ver projetos</a>
       </div>
       <div class="facts">
-        <div><strong>2</strong><span>sites de clientes no ar</span></div>
-        <div><strong>7</strong><span>projetos nesta página</span></div>
-        <div><strong>Celular + PC</strong><span>em todos os projetos</span></div>
+        <div><strong>4</strong><span>sites e apps no ar</span></div>
+        <div><strong>8</strong><span>projetos nesta página</span></div>
+        <div><strong>PT · EN · ES</strong><span>idiomas no SST Smart</span></div>
       </div>
     </div>
     <div class="hfig" role="img" aria-label="Ilustração de um site aberto no navegador e de um app no celular">
@@ -130,73 +132,141 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
       </svg>
     </div>
   </div>
+  <div class="marq" aria-hidden="true"><div>
+    <span>Sites responsivos</span><span>Apps com IA</span><span>Google Apps Script</span><span>Integração com Drive e Planilhas</span><span>PDF automático</span><span>Assinatura na tela</span><span>3 idiomas</span><span>Funciona sem internet</span><span>LGPD</span>
+    <span>Sites responsivos</span><span>Apps com IA</span><span>Google Apps Script</span><span>Integração com Drive e Planilhas</span><span>PDF automático</span><span>Assinatura na tela</span><span>3 idiomas</span><span>Funciona sem internet</span><span>LGPD</span>
+  </div></div>
 </section>
 
 <style>
-.live{margin-top:clamp(-80px,-6vw,-48px);padding-top:0}
-.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:22px}
-.fcard{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 18px 40px -24px #0E1B2C66;transition:transform .2s}
+.sst{background:linear-gradient(160deg,#0B3F4A 0%,#0E5C63 100%);color:#EAF4F3;overflow:hidden}
+.sst .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center}
+.sst .kick{color:#FFB37A;display:inline-flex;gap:8px;align-items:center}
+.sst .kick i{width:8px;height:8px;border-radius:50%;background:#F26B1D;animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px #F26B1D33}}
+.sst h2{margin:12px 0 0;font-size:clamp(38px,5vw,58px)}
+.sst .lead{font-size:19px;color:#CFE3E1;margin:16px 0 24px;max-width:32em}
+.feats{list-style:none;padding:0;margin:0 0 28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}
+.feats li{display:flex;gap:10px;align-items:flex-start;font-size:15px;color:#EAF4F3}
+.feats svg{width:20px;height:20px;flex:none;margin-top:2px;stroke:#FFB37A}
+.bo{background:#F26B1D;color:#fff}.bo:hover{background:#FF8640}
+.bw{border-color:#ffffff55;color:#fff;background:transparent}.bw:hover{border-color:#fff}
+.pdf{display:inline-flex;align-items:center;gap:8px;margin-top:16px;color:#FFD2B0;font-weight:600;min-height:44px}
+.tour{display:flex;flex-direction:column;align-items:center;gap:18px}
+.stage{position:relative;width:100%;height:clamp(440px,52vw,560px);display:grid;place-items:center}
+.dev{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transform:scale(.96) translateY(10px);transition:opacity .45s,transform .45s;pointer-events:none}
+.dev.on{opacity:1;transform:none;pointer-events:auto}
+.phone{height:100%;aspect-ratio:780/1688;max-width:100%;border-radius:38px;padding:10px;background:#071E24;box-shadow:0 30px 60px -20px #000a,inset 0 0 0 2px #2E6E74}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:30px;display:block;background:#F4F2EE}
+.lap{width:100%;max-width:560px}
+.lap .scr{border-radius:14px 14px 0 0;padding:28px 10px 10px;background:#071E24;box-shadow:0 30px 60px -20px #000a,inset 0 0 0 2px #2E6E74;position:relative}
+.lap .scr::before{content:"";position:absolute;left:14px;top:11px;width:44px;height:8px;border-radius:4px;background:radial-gradient(circle at 4px 4px,#FF7B72 3.5px,transparent 4px),radial-gradient(circle at 22px 4px,#FFB86B 3.5px,transparent 4px),radial-gradient(circle at 40px 4px,#3DDC97 3.5px,transparent 4px)}
+.lap img{width:100%;display:block;border-radius:6px;background:#F4F2EE}
+.lap .base{height:14px;margin:0 -4%;border-radius:0 0 14px 14px;background:linear-gradient(#2E6E74,#164B52)}
+.cap{text-align:center;min-height:52px;max-width:30em}
+.cap strong{display:block;font-family:'Space Grotesk';font-size:20px}
+.cap span{color:#CFE3E1;font-size:15px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;align-items:center}
+.tabs button.t{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid #ffffff40;background:transparent;color:#EAF4F3;font:500 14px Inter,sans-serif;cursor:pointer;position:relative;overflow:hidden}
+.tabs button.t[aria-selected=true]{background:#fff;color:#0B3F4A;border-color:#fff}
+.tabs button.t[aria-selected=true]::after{content:"";position:absolute;left:0;bottom:0;height:3px;background:#F26B1D;width:0;animation:prog var(--dur) linear forwards}
+.paused .tabs button.t::after{animation-play-state:paused}
+@keyframes prog{to{width:100%}}
+.tabs .nav{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff40;background:transparent;color:#fff;cursor:pointer;font-size:18px}
+@media(max-width:900px){.sst .wrap{grid-template-columns:minmax(0,1fr)}.tour{order:-1}}
+@media(max-width:480px){.feats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sst" id="sst-smart" aria-labelledby="t-sst">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kick"><i aria-hidden="true"></i>Produto próprio · no ar</span>
+      <h2 id="t-sst">SST Smart</h2>
+      <p class="lead">App completo de Segurança do Trabalho para técnicos e pequenas empresas. Da visita ao documento, ele diz qual é o próximo passo, e os arquivos ficam no Google Drive do próprio usuário.</p>
+      <ul class="feats">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>PGR passo a passo com matriz de risco</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Inspeção por foto com IA</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Checklists por NR com evidência</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Fichas de EPI com assinatura na tela</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Controle de ASOs e CAT guiada</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Laudos de ruído, calor e químicos</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Português, inglês e espanhol</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Marca própria (white label)</li>
+      </ul>
+      <div class="acts">
+        <a class="btn bo" href="https://app.sstsmart.com.br" target="_blank" rel="noopener">Testar 3 dias grátis</a>
+        <a class="btn bw" href="https://sstsmart.com.br/" target="_blank" rel="noopener">Conhecer o site<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+      <a class="pdf" href="https://sstsmart.com.br/exemplo-pgr.pdf" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 14h6M9 17h4"/></svg>Ver um PGR gerado pelo app (PDF de exemplo)</a>
+    </div>
+
+    <div class="tour rv" id="tour" aria-roledescription="carrossel" aria-label="Tour pelas telas do SST Smart">
+      <div class="stage" id="stage"></div>
+      <div class="cap" aria-live="polite"><strong id="capT"></strong><span id="capS"></span></div>
+      <div class="tabs" role="tablist" aria-label="Telas">
+        <button class="nav" type="button" id="prev" aria-label="Tela anterior">‹</button>
+        <span id="tabs" style="display:contents"></span>
+        <button class="nav" type="button" id="next" aria-label="Próxima tela">›</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;margin-top:30px}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 18px 40px -24px #0E1B2C55;transition:transform .2s}
 .fcard:hover{transform:translateY(-4px)}
 .shot{aspect-ratio:16/8.5;position:relative}
 .shot svg{position:absolute;inset:0;width:100%;height:100%}
 .fbody{padding:24px 26px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
 .fbody .row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .onair{font-size:13px;font-weight:600;color:var(--mintink);display:inline-flex;align-items:center;gap:7px}
-.onair i{width:8px;height:8px;border-radius:50%;background:var(--mint);animation:pulse 2s infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 6px #3DDC9733}}
+.onair i{width:8px;height:8px;border-radius:50%;background:var(--mint)}
 .fbody h3{font-size:26px}
 .fbody p{margin:0;color:var(--soft)}
-.fbody .btn{margin-top:auto;align-self:flex-start;background:var(--ink);color:var(--bg)}
-.fbody .btn:hover{background:var(--mintink)}
+.fbody .acts{margin-top:auto;padding-top:6px}
+.bd{background:var(--ink);color:var(--bg)}.bd:hover{background:var(--mintink)}
+.bl{border-color:var(--line);color:var(--ink);background:transparent}.bl:hover{border-color:var(--mintink)}
 .url{font-size:14px;color:var(--soft);overflow-wrap:anywhere}
+.sub{color:var(--soft);margin:10px 0 0;max-width:38em}
 </style>
-<section class="band live" aria-labelledby="t-live">
+<section class="band" id="no-ar" aria-labelledby="t-ar">
   <div class="wrap">
-    <h2 id="t-live" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Sites no ar</h2>
+    <h2 id="t-ar" class="rv">Sites e catálogos de clientes no ar</h2>
+    <p class="sub rv">Clique e navegue de verdade. Nos sites, a prévia ao vivo mostra como ficam no computador e no celular.</p>
     <div class="feat">
-      <article class="fcard">
-        <div class="shot" style="background:#E8F1FB" aria-hidden="true">
-          <svg viewBox="0 0 480 255" preserveAspectRatio="xMidYMid slice">
-            <rect x="40" y="26" width="400" height="250" rx="14" fill="#fff" stroke="#C9D6E6"/>
-            <path d="M40 56V40a14 14 0 0 1 14-14h372a14 14 0 0 1 14 14v16z" fill="#DCE6F2"/>
-            <circle cx="60" cy="41" r="4" fill="#FF7B72"/><circle cx="74" cy="41" r="4" fill="#FFB86B"/><circle cx="88" cy="41" r="4" fill="#3DDC97"/>
-            <rect x="40" y="56" width="400" height="110" fill="#123A6B"/>
-            <rect x="62" y="80" width="150" height="14" rx="4" fill="#fff"/><rect x="62" y="102" width="120" height="14" rx="4" fill="#fff"/>
-            <rect x="62" y="128" width="88" height="24" rx="12" fill="#25D366"/>
-            <path d="M300 150c0-30 20-48 50-48h40c18 0 28 12 28 26v22z" fill="#5B8FD1"/><rect x="292" y="146" width="134" height="14" rx="5" fill="#3F6FAF"/>
-            <circle cx="380" cy="86" r="10" fill="#fff" opacity=".7"/><circle cx="398" cy="74" r="6" fill="#fff" opacity=".5"/><circle cx="364" cy="70" r="5" fill="#fff" opacity=".5"/>
-            <g fill="#EEF3F8"><rect x="62" y="184" width="104" height="70" rx="10"/><rect x="186" y="184" width="104" height="70" rx="10"/><rect x="310" y="184" width="104" height="70" rx="10"/></g>
-            <g fill="#123A6B"><rect x="74" y="198" width="44" height="7" rx="3"/><rect x="198" y="198" width="44" height="7" rx="3"/><rect x="322" y="198" width="44" height="7" rx="3"/></g>
-          </svg>
-        </div>
+      <article class="fcard rv">
+        <div class="shot" style="background:#F4F1E8"><img src="assets/superheroclean.webp" alt="Página inicial do site Super Hero Clean com o mascote e o botão Ver preços" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top"></div>
         <div class="fbody">
           <div class="row"><span class="onair"><i></i>No ar</span><span class="url">hs-webstudio.github.io/superheroclean</span></div>
           <h3>Super Hero Clean</h3>
-          <p>Site de higienização de estofados, colchões, carpetes e carros em Porto Alegre. Serviços, tabela de preços, dúvidas frequentes e WhatsApp em destaque. O dono troca fotos, preços e promoções num painel com login Google.</p>
-          <a class="btn" href="https://hs-webstudio.github.io/superheroclean/" target="_blank" rel="noopener">Abrir o site<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <p>Higienização de estofados, colchões, carpetes e carros em Porto Alegre. Serviços, tabela de preços, dúvidas frequentes e WhatsApp em destaque; o dono troca fotos, preços e promoções num painel com login Google.</p>
+          <div class="acts">
+            <button class="btn bd js-prev" type="button" data-url="https://hs-webstudio.github.io/superheroclean/" data-name="Super Hero Clean">Prévia ao vivo</button>
+            <a class="btn bl" href="https://hs-webstudio.github.io/superheroclean/" target="_blank" rel="noopener">Abrir o site</a>
+          </div>
         </div>
       </article>
-      <article class="fcard">
-        <div class="shot" style="background:#FFF3E3" aria-hidden="true">
-          <svg viewBox="0 0 480 255" preserveAspectRatio="xMidYMid slice">
-            <rect x="40" y="26" width="400" height="250" rx="14" fill="#fff" stroke="#EAD8BF"/>
-            <path d="M40 56V40a14 14 0 0 1 14-14h372a14 14 0 0 1 14 14v16z" fill="#F3E6D3"/>
-            <circle cx="60" cy="41" r="4" fill="#FF7B72"/><circle cx="74" cy="41" r="4" fill="#FFB86B"/><circle cx="88" cy="41" r="4" fill="#3DDC97"/>
-            <rect x="40" y="56" width="400" height="110" fill="#102B59"/>
-            <rect x="62" y="80" width="170" height="14" rx="4" fill="#fff"/><rect x="62" y="102" width="110" height="14" rx="4" fill="#FFB86B"/>
-            <rect x="62" y="128" width="100" height="24" rx="12" fill="#FFB86B"/>
-            <rect x="300" y="74" width="112" height="72" rx="14" fill="#1E4380"/>
-            <rect x="312" y="86" width="62" height="16" rx="8" fill="#fff"/><rect x="336" y="110" width="64" height="16" rx="8" fill="#FFB86B"/>
-            <path d="M330 146l-8 12 18-12z" fill="#1E4380"/>
-            <g fill="#FBF4EA"><rect x="62" y="184" width="104" height="70" rx="10"/><rect x="186" y="184" width="104" height="70" rx="10"/><rect x="310" y="184" width="104" height="70" rx="10"/></g>
-            <circle cx="88" cy="210" r="12" fill="#102B59"/><circle cx="212" cy="210" r="12" fill="#FFB86B"/><circle cx="336" cy="210" r="12" fill="#7CC4FF"/>
-          </svg>
-        </div>
+      <article class="fcard rv">
+        <div class="shot" style="background:#F4F1E8"><img src="assets/beyond-english.webp" alt="Página inicial do site Beyond English! da Teacher Júlia" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top"></div>
         <div class="fbody">
           <div class="row"><span class="onair"><i></i>No ar</span><span class="url">hs-webstudio.github.io/jusenigaliaenglish</span></div>
           <h3>Beyond English!</h3>
           <p>Site da Teacher Júlia para aulas de inglês online e personalizadas: inglês para viagem, aulas com cultura pop (séries, livros, música e games) e um chat gratuito para praticar.</p>
-          <a class="btn" href="https://hs-webstudio.github.io/jusenigaliaenglish/" target="_blank" rel="noopener">Abrir o site<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <div class="acts">
+            <button class="btn bd js-prev" type="button" data-url="https://hs-webstudio.github.io/jusenigaliaenglish/" data-name="Beyond English!">Prévia ao vivo</button>
+            <a class="btn bl" href="https://hs-webstudio.github.io/jusenigaliaenglish/" target="_blank" rel="noopener">Abrir o site</a>
+          </div>
+        </div>
+      </article>
+      <article class="fcard rv">
+        <div class="shot" style="background:#F4F1E8"><img src="assets/sabores-msa.webp" alt="Catálogo do Sabores MSA com salgados, filtros e carrinho" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top"></div>
+        <div class="fbody">
+          <div class="row"><span class="onair"><i></i>No ar</span><span class="url">Catálogo &amp; pedidos</span></div>
+          <h3>Sabores MSA</h3>
+          <p>Catálogo online de um fornecedor de salgados e assados artesanais para comércios e revendas. Busca, filtros por tipo (fritos, assados, mini por kg), destaques, carrinho, página do chef e da equipe e encomendas pelo WhatsApp.</p>
+          <div class="acts">
+            <a class="btn bd" href="https://script.google.com/macros/s/AKfycbyTzn_GxAAwcU1_EaJBL1TRip66oqwpZGKcP3JrPYxkHndJ-SNB-5cqvhFIhv298FwA/exec" target="_blank" rel="noopener">Abrir o catálogo<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
         </div>
       </article>
     </div>
@@ -204,17 +274,17 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
 </section>
 
 <style>
-#projetos{padding-top:clamp(24px,3vw,40px)}
+.alt{background:light-dark(#EAF0F6,#0F1E31)}
 .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
-.head p{color:var(--soft);margin:10px 0 0;max-width:36em}
 .filters{display:flex;gap:8px;flex-wrap:wrap}
 .filters button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
 .filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;animation:pop .4s both}
+@keyframes pop{from{opacity:0;transform:translateY(12px)}}
 .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -24px #0E1B2C66}
-.pic{height:150px;display:grid;place-items:center;position:relative}
-.pic svg{width:110px;height:110px}
+.pic{height:140px;display:grid;place-items:center}
+.pic svg{width:104px;height:104px}
 .c-site .pic{background:linear-gradient(135deg,#0E3B2E,#16624A)}.c-ia .pic{background:linear-gradient(135deg,#0E2A4A,#1F5A93)}.c-sis .pic{background:linear-gradient(135deg,#3A2209,#8A4B0B)}
 .cb{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
 .tag{align-self:flex-start;font-size:13px;font-weight:600;padding:4px 11px;border-radius:999px;border:1px solid currentColor}
@@ -228,12 +298,12 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
 .more{margin-top:auto;padding-top:6px;font-weight:600;text-decoration:none;display:inline-flex;gap:6px;align-items:center;min-height:44px}
 .more:hover{text-decoration:underline}
 </style>
-<section class="band" id="projetos">
+<section class="band alt" id="projetos">
   <div class="wrap">
-    <div class="head">
+    <div class="head rv">
       <div>
-        <h2>Projetos</h2>
-        <p>Sites de clientes, apps para a minha área técnica e ferramentas para a família. Cada um nasceu de um problema real.</p>
+        <h2>Todos os projetos</h2>
+        <p class="sub">Produto próprio, sites de clientes e ferramentas para a família. Cada um nasceu de um problema real.</p>
       </div>
       <div class="filters" role="group" aria-label="Filtrar projetos">
         <button type="button" data-f="todos" aria-pressed="true">Todos</button>
@@ -247,41 +317,33 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
 </section>
 
 <style>
-.alt{background:light-dark(#EAF0F6,#0F1E31)}
 .svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:30px}
-.svc div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.svc>div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
 .svc .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--navy)}
 .svc .ic svg{width:26px;height:26px;stroke:var(--mint)}
 .svc h3{font-size:20px;margin:16px 0 6px}
 .svc p{margin:0;color:var(--soft)}
-</style>
-<section class="band alt" id="servicos">
-  <div class="wrap">
-    <h2>O que eu faço</h2>
-    <div class="svc">
-      <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></span><h3>Sites</h3><p>Página para empresa ou profissional, rápida no celular, com botão de WhatsApp e painel para você trocar fotos e preços.</p></div>
-      <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><h3>Apps e sistemas</h3><p>Agendas, reservas, controles e cadastros sob medida, no celular e no computador.</p></div>
-      <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg></span><h3>Inteligência artificial</h3><p>Leitura de fotos, documentos e cupons, respostas automáticas e assistentes treinados no seu assunto.</p></div>
-      <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M4 10h16M10 4v16"/></svg></span><h3>Catálogos e automações</h3><p>Catálogos em PDF, artes para status e rotinas com Google Planilhas e Formulários.</p></div>
-    </div>
-  </div>
-</section>
-
-<style>
-.steps{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:22px;counter-reset:s}
+.steps{list-style:none;padding:0;margin:56px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:22px;counter-reset:s}
 .steps li{counter-increment:s;border-top:3px solid var(--mint);padding-top:18px}
 .steps li::before{content:"Passo " counter(s);font-size:14px;font-weight:600;color:var(--mintink)}
 .steps h3{font-size:21px;margin:6px 0}
 .steps p{margin:0;color:var(--soft)}
 </style>
-<section class="band" id="processo">
+<section class="band" id="servicos">
   <div class="wrap">
-    <h2>Como trabalho</h2>
-    <ol class="steps">
-      <li><h3>Conversa</h3><p>Entendo o seu negócio, quem vai usar e o que precisa resolver primeiro.</p></li>
-      <li><h3>Prévia em imagem</h3><p>Você aprova o visual das telas antes de eu programar. Sem surpresa no final.</p></li>
-      <li><h3>Desenvolvimento</h3><p>Construo, testo no celular e no computador e mostro cada etapa.</p></li>
-      <li><h3>No ar e suporte</h3><p>Publico, explico como usar e ajusto o que for preciso depois.</p></li>
+    <h2 class="rv">O que eu faço</h2>
+    <div class="svc">
+      <div class="rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></span><h3>Sites</h3><p>Página para empresa ou profissional, rápida no celular, com botão de WhatsApp e painel para você trocar fotos e preços.</p></div>
+      <div class="rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><h3>Apps e sistemas</h3><p>Agendas, reservas, controles e cadastros sob medida, no celular e no computador, com PDF e assinatura na tela.</p></div>
+      <div class="rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg></span><h3>Inteligência artificial</h3><p>Leitura de fotos, documentos e cupons, respostas automáticas e assistentes treinados no seu assunto.</p></div>
+      <div class="rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M4 10h16M10 4v16"/></svg></span><h3>Catálogos e automações</h3><p>Catálogos em PDF, artes para status e rotinas com Google Planilhas, Drive e Formulários.</p></div>
+    </div>
+    <h2 class="rv" id="processo" style="margin-top:72px">Como trabalho</h2>
+    <ol class="steps" style="margin-top:30px">
+      <li class="rv"><h3>Conversa</h3><p>Entendo o seu negócio, quem vai usar e o que precisa resolver primeiro.</p></li>
+      <li class="rv"><h3>Prévia em imagem</h3><p>Você aprova o visual das telas antes de eu programar. Sem surpresa no final.</p></li>
+      <li class="rv"><h3>Desenvolvimento</h3><p>Construo, testo no celular e no computador e mostro cada etapa.</p></li>
+      <li class="rv"><h3>No ar e suporte</h3><p>Publico, explico como usar e ajusto o que for preciso depois.</p></li>
     </ol>
   </div>
 </section>
@@ -305,12 +367,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </style>
 <section class="band contact" id="contato">
   <div class="wrap">
-    <div>
+    <div class="rv">
       <h2>Tem uma ideia? Vamos tirar do papel.</h2>
       <p>Orçamento sem compromisso. Me conte em uma mensagem o que você precisa e eu respondo com os próximos passos.</p>
       <a class="btn b1 js-wa" href="#contato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Chamar no WhatsApp</a>
     </div>
-    <div class="ways">
+    <div class="ways rv">
       <a class="js-wa" href="#contato"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg><span><small>WhatsApp</small><strong id="waTxt"></strong></span></a>
       <a id="mail" href="#contato"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span><small>E-mail</small><strong id="mailTxt"></strong></span></a>
       <a href="https://github.com/hs-webstudio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><span><small>GitHub</small><strong>github.com/hs-webstudio</strong></span></a>
@@ -320,26 +382,101 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <footer><div class="wrap"><span>© <span id="ano"></span> HS Web Studio · Heitor Senigalia</span><span>Florianópolis/SC</span></div></footer>
 <a class="fab js-wa" href="#contato" aria-label="Conversar no WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
 
+<style>
+.modal{position:fixed;inset:0;z-index:50;background:#050B14e6;display:none;flex-direction:column;align-items:center;padding:16px;gap:14px}
+.modal.open{display:flex}
+.mbar{width:100%;max-width:1200px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:#fff}
+.mbar strong{font-family:'Space Grotesk';font-size:20px}
+.seg{display:flex;background:#ffffff14;border-radius:12px;padding:4px}
+.seg button{min-height:40px;padding:0 14px;border-radius:9px;border:0;background:transparent;color:#C9D3DF;font:600 14px Inter,sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{background:#fff;color:var(--navy)}
+.mbar .x{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff40;background:transparent;color:#fff;font-size:22px;cursor:pointer}
+.mbar a{color:var(--mint);font-weight:600;font-size:14px}
+.view{flex:1;width:100%;display:grid;place-items:center;min-height:0}
+.frame{width:100%;max-width:1200px;height:100%;background:#fff;border-radius:14px;overflow:hidden;transition:max-width .35s,border-radius .35s;border:10px solid #13243A}
+.frame.mob{max-width:390px;border-radius:36px;border-width:12px}
+.frame iframe{width:100%;height:100%;border:0;display:block}
+.mnote{color:#A9B6C6;font-size:13px;text-align:center}
+</style>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="mbar">
+    <strong id="mTitle"></strong>
+    <div class="seg" role="group" aria-label="Tamanho da tela">
+      <button type="button" data-v="pc" aria-pressed="true">Computador</button>
+      <button type="button" data-v="mob" aria-pressed="false">Celular</button>
+    </div>
+    <span style="display:flex;gap:14px;align-items:center"><a id="mOpen" href="#" target="_blank" rel="noopener">Abrir em nova aba ↗</a><button class="x" type="button" id="mClose" aria-label="Fechar prévia">×</button></span>
+  </div>
+  <div class="view"><div class="frame" id="frame"><iframe id="ifr" title="Prévia do site" loading="lazy"></iframe></div></div>
+  <p class="mnote">Se a prévia não carregar aqui, use “Abrir em nova aba”.</p>
+</div>
+
 <script>
 {
   const WHATSAPP = '5548984824040';
   const EMAIL = 'senigaliaheitor@gmail.com';
   const MSG = 'Olá, Heitor! Vi seu portfólio e quero um orçamento.';
   const wa = msg => 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* Tour do SST Smart */
+  const slides = [
+    { img:'assets/sst/app-inicio.webp', kind:'phone', tab:'Início', t:'Tela inicial', s:'Três ações claras: atender uma empresa, inspeção por foto e tirar dúvida de NR.' },
+    { img:'assets/sst/app-jornada.webp', kind:'phone', tab:'Jornada', t:'Jornada da empresa', s:'Seis etapas, da visita à pasta técnica. O app mostra o que fazer agora.' },
+    { img:'assets/sst/app-checklists.webp', kind:'phone', tab:'Checklists', t:'Checklists por NR', s:'Conforme, não conforme ou não se aplica, com evidência e medidas sugeridas.' },
+    { img:'assets/sst/app-matriz.webp', kind:'lap', tab:'Matriz de risco', t:'Matriz de risco do PGR', s:'Severidade × probabilidade, risco inicial e residual, critérios editáveis.' },
+    { img:'assets/sst/app-epi.webp', kind:'lap', tab:'EPIs', t:'Fichas de EPI', s:'Entregas, trocas vencidas e assinatura do trabalhador direto na tela.' }
+  ];
+  const DUR = 5000;
+  const stage = document.getElementById('stage'), tabsEl = document.getElementById('tabs'), tour = document.getElementById('tour');
+  stage.innerHTML = slides.map((x, i) => x.kind === 'phone'
+    ? `<div class="dev" data-i="${i}"><div class="phone"><img src="${x.img}" alt="${esc(x.t)} do SST Smart" loading="lazy" width="780" height="1688"></div></div>`
+    : `<div class="dev" data-i="${i}"><div class="lap"><div class="scr"><img src="${x.img}" alt="${esc(x.t)} do SST Smart" loading="lazy"></div><div class="base"></div></div></div>`).join('');
+  tabsEl.innerHTML = slides.map((x, i) => `<button class="t" type="button" role="tab" id="tb${i}" aria-selected="false">${esc(x.tab)}</button>`).join('');
+  tour.style.setProperty('--dur', DUR + 'ms');
+  let cur = 0, timer = null, paused = false;
+  function show(i){
+    cur = (i + slides.length) % slides.length;
+    stage.querySelectorAll('.dev').forEach(d => d.classList.toggle('on', +d.dataset.i === cur));
+    tabsEl.querySelectorAll('.t').forEach((b, k) => {
+      b.setAttribute('aria-selected', k === cur);
+      if (k === cur) { b.style.animation = 'none'; void b.offsetWidth; b.style.animation = ''; }
+    });
+    document.getElementById('capT').textContent = slides[cur].t;
+    document.getElementById('capS').textContent = slides[cur].s;
+    plan();
+  }
+  function plan(){ clearTimeout(timer); if (!paused && !reduce) timer = setTimeout(() => show(cur + 1), DUR); }
+  function setPaused(p){ paused = p; tour.classList.toggle('paused', p); plan(); }
+  tabsEl.querySelectorAll('.t').forEach((b, k) => b.addEventListener('click', () => show(k)));
+  document.getElementById('prev').addEventListener('click', () => show(cur - 1));
+  document.getElementById('next').addEventListener('click', () => show(cur + 1));
+  tour.addEventListener('mouseenter', () => setPaused(true));
+  tour.addEventListener('mouseleave', () => setPaused(false));
+  tour.addEventListener('focusin', () => setPaused(true));
+  tour.addEventListener('focusout', () => setPaused(false));
+  tour.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
+  let sx = null;
+  stage.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, { passive:true });
+  stage.addEventListener('touchend', e => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1)); sx = null; });
+  if (reduce) tour.classList.add('paused');
+  show(0);
+
+  /* Projetos */
   const icons = {
     site:'<rect x="10" y="18" width="80" height="62" rx="8" fill="#ffffff22" stroke="#3DDC97" stroke-width="3"/><path d="M10 32h80" stroke="#3DDC97" stroke-width="3"/><rect x="20" y="42" width="34" height="8" rx="4" fill="#fff"/><rect x="20" y="56" width="24" height="12" rx="6" fill="#3DDC97"/><rect x="60" y="42" width="20" height="26" rx="4" fill="#ffffff55"/>',
-    shield:'<path d="M50 12l32 12v22c0 22-14 36-32 42-18-6-32-20-32-42V24z" fill="#ffffff22" stroke="#7CC4FF" stroke-width="3"/><circle cx="50" cy="48" r="14" fill="none" stroke="#fff" stroke-width="3"/><circle cx="50" cy="48" r="5" fill="#7CC4FF"/><path d="M30 48c6-10 34-10 40 0" stroke="#7CC4FF" stroke-width="2" fill="none"/>',
+    shield:'<path d="M50 12l32 12v22c0 22-14 36-32 42-18-6-32-20-32-42V24z" fill="#ffffff22" stroke="#7CC4FF" stroke-width="3"/><path d="M36 50l10 10 18-20" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
     eye:'<path d="M12 50c10-18 24-26 38-26s28 8 38 26c-10 18-24 26-38 26S22 68 12 50z" fill="#ffffff22" stroke="#7CC4FF" stroke-width="3"/><circle cx="50" cy="50" r="12" fill="#7CC4FF"/><path d="M74 20c6 4 9 9 10 15M80 12c8 5 12 12 13 20" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>',
     cal:'<rect x="14" y="20" width="72" height="64" rx="8" fill="#ffffff22" stroke="#FFB86B" stroke-width="3"/><path d="M14 36h72M32 12v14M68 12v14" stroke="#FFB86B" stroke-width="3" stroke-linecap="round"/><g fill="#fff"><rect x="24" y="46" width="12" height="10" rx="2"/><rect x="44" y="46" width="12" height="10" rx="2"/><rect x="24" y="64" width="12" height="10" rx="2"/></g><rect x="64" y="46" width="12" height="10" rx="2" fill="#FFB86B"/><path d="M46 70l4 4 8-8" stroke="#FFB86B" stroke-width="3" fill="none" stroke-linecap="round"/>',
     coin:'<rect x="30" y="10" width="40" height="78" rx="9" fill="#ffffff22" stroke="#FFB86B" stroke-width="3"/><rect x="38" y="24" width="24" height="10" rx="3" fill="#fff"/><path d="M38 70l8-10 8 6 8-14" stroke="#FFB86B" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="76" cy="66" r="14" fill="#FFB86B"/><path d="M76 59v14M72 62h6a3 3 0 0 1 0 6h-4" stroke="#3A2209" stroke-width="2.5" fill="none" stroke-linecap="round"/>',
+    cart:'<path d="M10 20h12l10 44h44l8-30H28" fill="none" stroke="#FFB86B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="34" y="36" width="46" height="22" rx="4" fill="#ffffff22"/><circle cx="40" cy="78" r="7" fill="#fff"/><circle cx="72" cy="78" r="7" fill="#fff"/><circle cx="50" cy="46" r="5" fill="#FFB86B"/><circle cx="64" cy="46" r="5" fill="#FFB86B"/>',
     bottle:'<rect x="40" y="12" width="20" height="12" rx="3" fill="#3DDC97"/><path d="M34 30h32l6 10v40a8 8 0 0 1-8 8H36a8 8 0 0 1-8-8V40z" fill="#ffffff22" stroke="#3DDC97" stroke-width="3"/><rect x="38" y="50" width="24" height="18" rx="3" fill="#fff"/><path d="M42 24h16v6H42z" fill="#ffffff55"/>'
   };
-
   const projects = [
-    { f:'ia', tag:'App + IA', icon:'shield', title:'Assistente de segurança do trabalho', intro:'App de campo usado por uma equipe técnica de segurança do trabalho.',
-      prob:'Levantamentos de risco feitos em papel, prancheta e notebook.', done:'Foto da máquina ou do local e a IA aponta riscos citando as normas, gera documento em PDF e traz checklists por norma.',
-      tech:['Google Workspace','Gemini','Mobile first'] },
+    { f:'ia', tag:'Produto próprio · IA', icon:'shield', title:'SST Smart', intro:'App completo de Segurança do Trabalho, vendido por assinatura com 3 dias grátis.',
+      prob:'Técnicos e pequenas empresas presos em papel, planilhas e sistemas caros.', done:'PGR com matriz de risco, inspeção por foto com IA, checklists, EPIs com assinatura, ASOs, CAT guiada e laudos, em 3 idiomas.',
+      tech:['Apps Script','Google Drive','Gemini','Testes automáticos'], link:'https://sstsmart.com.br/', linkTxt:'Conhecer o SST Smart' },
     { f:'ia', tag:'IA + voz', icon:'eye', title:'Descrição de imagens por voz', intro:'App de acessibilidade para pessoas com deficiência visual.',
       prob:'Ler rótulos e preços e entender o que aparece numa foto sem enxergar.', done:'Descreve a imagem, lê textos e números em voz alta e diz se um alimento está em boas condições, com comandos de voz.',
       tech:['Web app','Gemini','Síntese de voz'] },
@@ -349,26 +486,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     { f:'sis', tag:'Celular + PC', icon:'coin', title:'Finanças da família', intro:'Controle financeiro simples para organizar as contas da casa.',
       prob:'Gastos espalhados entre extratos, cupons e anotações.', done:'Lançamento rápido no celular, importação de extrato, leitura de cupom por foto e contas fixas automáticas, com painel no PC.',
       tech:['Web app','IA para cupons'] },
-    { f:'site', tag:'Catálogo + mídia', icon:'bottle', title:'Loja de perfumes', intro:'Catálogo digital e artes de divulgação para uma loja de perfumes.',
-      prob:'Vender pelo WhatsApp sem um material bonito para mostrar.', done:'Catálogo em PDF com um produto por página, família olfativa e notas, mais artes e vídeos para status.',
-      tech:['PDF','Design','Vídeo'] },
     { f:'site', tag:'Site + painel', icon:'site', title:'Super Hero Clean', intro:'Site de higienização em Porto Alegre, com painel para o dono editar.',
       prob:'Aparecer bem no celular e atualizar o site sem depender de ninguém.', done:'Página única com preços, dúvidas e WhatsApp, mais painel com login Google para fotos e promoções.',
       tech:['HTML/CSS/JS','Apps Script','GitHub Pages'], link:'https://hs-webstudio.github.io/superheroclean/' },
     { f:'site', tag:'Site', icon:'site', title:'Beyond English!', intro:'Site de aulas de inglês online da Teacher Júlia.',
       prob:'Apresentar as aulas e captar alunos de forma simples.', done:'Seções de aulas, cultura pop, método e contato, com um chat gratuito para praticar inglês.',
-      tech:['HTML/CSS/JS','GitHub Pages'], link:'https://hs-webstudio.github.io/jusenigaliaenglish/' }
+      tech:['HTML/CSS/JS','GitHub Pages'], link:'https://hs-webstudio.github.io/jusenigaliaenglish/' },
+    { f:'sis', tag:'Catálogo + pedidos', icon:'cart', title:'Sabores MSA', intro:'Catálogo online de salgados e assados artesanais para comércios e revendas.',
+      prob:'Pedidos de revendedores espalhados no WhatsApp, sem um cardápio atualizado.', done:'Catálogo com busca, filtros, destaques, carrinho e envio do pedido pelo WhatsApp, mais a página do chef e da equipe.',
+      tech:['Apps Script','Carrinho','WhatsApp'], link:'https://script.google.com/macros/s/AKfycbyTzn_GxAAwcU1_EaJBL1TRip66oqwpZGKcP3JrPYxkHndJ-SNB-5cqvhFIhv298FwA/exec', linkTxt:'Abrir o catálogo' },
+    { f:'site', tag:'Catálogo + mídia', icon:'bottle', title:'Loja de perfumes', intro:'Catálogo digital e artes de divulgação para uma loja de perfumes.',
+      prob:'Vender pelo WhatsApp sem um material bonito para mostrar.', done:'Catálogo em PDF com um produto por página, família olfativa e notas, mais artes e vídeos para status.',
+      tech:['PDF','Design','Vídeo'] }
   ];
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const arrow = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>';
   const grid = document.getElementById('grid');
-
   function render(f){
-    grid.innerHTML = projects.filter(p => f === 'todos' || p.f === f).map(p => {
+    grid.innerHTML = projects.filter(p => f === 'todos' || p.f === f).map((p, i) => {
       const link = p.link
-        ? `<a class="more" href="${esc(p.link)}" target="_blank" rel="noopener">Ver site no ar ${arrow}</a>`
+        ? `<a class="more" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.linkTxt || 'Ver site no ar')} ${arrow}</a>`
         : `<a class="more" href="${esc(wa('Olá, Heitor! Vi no portfólio o projeto "' + p.title + '" e quero ver uma demonstração.'))}" target="_blank" rel="noopener">Pedir demonstração ${arrow}</a>`;
-      return `<article class="card c-${p.f}">
+      return `<article class="card c-${p.f}" style="animation-delay:${i * 60}ms">
         <div class="pic" aria-hidden="true"><svg viewBox="0 0 100 100">${icons[p.icon]}</svg></div>
         <div class="cb">
           <span class="tag">${esc(p.tag)}</span>
@@ -387,6 +525,31 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   }));
   render('todos');
 
+  /* Prévia ao vivo */
+  const modal = document.getElementById('modal'), frame = document.getElementById('frame'), ifr = document.getElementById('ifr');
+  let lastBtn = null;
+  function setView(v){ frame.classList.toggle('mob', v === 'mob'); modal.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v)); }
+  function openPrev(btn){
+    lastBtn = btn;
+    document.getElementById('mTitle').textContent = btn.dataset.name;
+    document.getElementById('mOpen').href = btn.dataset.url;
+    ifr.src = btn.dataset.url;
+    setView(innerWidth < 700 ? 'mob' : 'pc');
+    modal.classList.add('open'); document.body.style.overflow = 'hidden';
+    document.getElementById('mClose').focus();
+  }
+  function closePrev(){ modal.classList.remove('open'); ifr.src = 'about:blank'; document.body.style.overflow = ''; if (lastBtn) lastBtn.focus(); }
+  document.querySelectorAll('.js-prev').forEach(b => b.addEventListener('click', () => openPrev(b)));
+  modal.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => setView(b.dataset.v)));
+  document.getElementById('mClose').addEventListener('click', closePrev);
+  modal.addEventListener('click', e => { if (e.target === modal || e.target.classList.contains('view')) closePrev(); });
+  modal.addEventListener('keydown', e => { if (e.key === 'Escape') closePrev(); });
+
+  /* Aparecer ao rolar */
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin:'0px 0px -8% 0px' }) : null;
+  document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+
+  /* Contato */
   document.querySelectorAll('.js-wa').forEach(a => { a.href = wa(MSG); a.target = '_blank'; a.rel = 'noopener'; });
   const n = WHATSAPP.slice(2);
   document.getElementById('waTxt').textContent = `(${n.slice(0,2)}) ${n.slice(2,7)}-${n.slice(7)}`;
