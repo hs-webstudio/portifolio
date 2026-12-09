@@ -8,6 +8,12 @@
 <meta name="description" content="Sites, apps e sistemas sob medida em Florianópolis. Conheça o SST Smart e os projetos de Heitor Senigalia e peça um orçamento.">
 <meta property="og:title" content="HS Web Studio — Sites e apps sob medida">
 <meta property="og:description" content="Conheça os projetos de Heitor Senigalia e peça um orçamento pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hs-webstudio.github.io/portifolio/">
+<meta property="og:image" content="https://hs-webstudio.github.io/portifolio/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0E1B2C">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
@@ -50,7 +56,7 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
   <div class="wrap">
     <a class="logo" href="#inicio"><b>HS</b>HS Web Studio</a>
     <nav aria-label="Seções">
-      <a href="#sst-smart">SST Smart</a><a href="#no-ar">Sites no ar</a><a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a class="cta js-wa" href="#contato">Orçamento</a>
+      <a href="#sst-smart">SST Smart</a><a href="#no-ar">Sites no ar</a><a href="#projetos">Projetos</a><a href="#sobre">Sobre mim</a><a href="#servicos">Serviços</a><a class="cta js-wa" href="#contato">Orçamento</a>
     </nav>
   </div>
 </header>
@@ -317,6 +323,45 @@ html{scroll-padding-top:80px;scroll-behavior:smooth}
 </section>
 
 <style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:start}
+.me{background:var(--navy);color:#EEF3F8;border-radius:24px;padding:32px 28px;display:flex;flex-direction:column;gap:14px;box-shadow:0 18px 40px -24px #0E1B2C88}
+.me .av{width:88px;height:88px;border-radius:24px;background:var(--mint);color:var(--navy);display:grid;place-items:center;font:700 32px 'Space Grotesk',sans-serif}
+.me strong{font-family:'Space Grotesk';font-size:24px}
+.me ul{list-style:none;padding:0;margin:4px 0 0;display:grid;gap:10px;color:#C9D3DF;font-size:15px}
+.me li{display:flex;gap:10px;align-items:flex-start}
+.me li svg{width:18px;height:18px;flex:none;margin-top:3px;stroke:var(--mint)}
+.about .txt p{font-size:18px;color:var(--soft);margin:16px 0 0;max-width:36em}
+.about .txt p.hi{color:var(--ink);font-size:20px}
+.know{margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+.know h3{font-size:19px;margin-bottom:14px}
+.know .chips span{font-size:14px;padding:7px 13px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="sobre" aria-labelledby="t-sobre">
+  <div class="wrap">
+    <aside class="me rv" aria-label="Resumo">
+      <span class="av" aria-hidden="true">HS</span>
+      <strong>Heitor Senigalia</strong>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Técnico de Segurança do Trabalho</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM8 7h6"/></svg>Autodidata, aprendendo na prática</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Florianópolis/SC</li>
+      </ul>
+    </aside>
+    <div class="txt rv">
+      <h2 id="t-sobre">Sobre mim</h2>
+      <p class="hi">Oi, eu sou o Heitor. Sou Técnico de Segurança do Trabalho, autodidata e apaixonado por transformar problemas do dia a dia em soluções que funcionam.</p>
+      <p>Não tenho formação em programação. Tudo o que está aqui eu aprendi na prática: errando, testando e usando as ferramentas mais modernas, incluindo inteligência artificial, para tirar ideias do papel. Comecei criando ferramentas para facilitar meu próprio trabalho em SST. Foi assim que nasceu o SST Smart, e depois vieram sites e sistemas para outras pessoas.</p>
+      <p>O que eu trago para cada projeto é atenção ao problema real, cuidado com quem vai usar e muita vontade de fazer bem feito. Ainda tenho muito a aprender, e é exatamente isso que me move: cada projeto me ensina algo novo e me deixa melhor para o próximo.</p>
+      <div class="know">
+        <h3>O que já sei fazer</h3>
+        <div class="chips"><span>Sites responsivos</span><span>Apps com IA</span><span>Automações com Google Planilhas, Drive e Apps Script</span><span>Geração de PDF</span><span>Assinatura na tela</span><span>Sistemas com LGPD em mente</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
 .svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:30px}
 .svc>div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
 .svc .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--navy)}
@@ -488,10 +533,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       tech:['Web app','IA para cupons'] },
     { f:'site', tag:'Site + painel', icon:'site', title:'Super Hero Clean', intro:'Site de higienização em Porto Alegre, com painel para o dono editar.',
       prob:'Aparecer bem no celular e atualizar o site sem depender de ninguém.', done:'Página única com preços, dúvidas e WhatsApp, mais painel com login Google para fotos e promoções.',
-      tech:['HTML/CSS/JS','Apps Script','GitHub Pages'], link:'https://hs-webstudio.github.io/superheroclean/' },
+      tech:['Site responsivo','Apps Script','GitHub Pages'], link:'https://hs-webstudio.github.io/superheroclean/' },
     { f:'site', tag:'Site', icon:'site', title:'Beyond English!', intro:'Site de aulas de inglês online da Teacher Júlia.',
       prob:'Apresentar as aulas e captar alunos de forma simples.', done:'Seções de aulas, cultura pop, método e contato, com um chat gratuito para praticar inglês.',
-      tech:['HTML/CSS/JS','GitHub Pages'], link:'https://hs-webstudio.github.io/jusenigaliaenglish/' },
+      tech:['Site responsivo','GitHub Pages'], link:'https://hs-webstudio.github.io/jusenigaliaenglish/' },
     { f:'sis', tag:'Catálogo + pedidos', icon:'cart', title:'Sabores MSA', intro:'Catálogo online de salgados e assados artesanais para comércios e revendas.',
       prob:'Pedidos de revendedores espalhados no WhatsApp, sem um cardápio atualizado.', done:'Catálogo com busca, filtros, destaques, carrinho e envio do pedido pelo WhatsApp, mais a página do chef e da equipe.',
       tech:['Apps Script','Carrinho','WhatsApp'], link:'https://script.google.com/macros/s/AKfycbyTzn_GxAAwcU1_EaJBL1TRip66oqwpZGKcP3JrPYxkHndJ-SNB-5cqvhFIhv298FwA/exec', linkTxt:'Abrir o catálogo' },
