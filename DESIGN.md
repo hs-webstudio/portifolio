@@ -40,7 +40,7 @@ Escala: 12 / 15 / 17 / 19–21 / 28 / 36–58 (h2) / 46–78 (h1).
 - **Botões**: pílula 52px (44px em cartões). `btn-cheio` (terracota), `btn-linha` (borda tinta), `btn-escuro`. Hover sobe 2px; foco com contorno sol.
 - **Janela de navegador**: barra 22px com bolinhas terracota/sol/folha e nome do projeto em mono.
 - **Cartão de projeto**: número `P·0X`, etiquetas (com "● No ar"), Problema / O que fiz, links para site e código.
-- **Selo circular**: texto em anel "PENSADO EM FLORIPA • FEITO COM CAPRICHO •" girando devagar.
+- **Selo circular**: texto em anel "FEITO COM CAPRICHO • SEMPRE APRENDENDO •" girando devagar.
 
 ## Detalhes de assinatura
 Sublinhado desenhado à mão no itálico do título, nota de rodapé com asterisco, anotações em Caveat, marcas de corte nos cantos da vitrine, coordenadas de Florianópolis, seções numeradas 01–05.
