@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Heitor Senigalia — sites e apps que viram coisas reais</title>
-<meta name="description" content="Portfólio de Heitor Senigalia, técnico de segurança do trabalho e desenvolvedor autodidata em Florianópolis. Projetos no ar, com link para conferir.">
+<meta name="description" content="Portfólio de Heitor Senigalia, técnico de segurança do trabalho e desenvolvedor em Florianópolis. Projetos no ar, com link para conferir.">
 <meta property="og:title" content="Heitor Senigalia — ideias que viram coisas reais">
 <meta property="og:description" content="Sites e apps no ar, todos com link para você conferir.">
 <meta property="og:type" content="website">
@@ -182,7 +182,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--sol);outline-offset
 .texto p.oi{font-size:21px;color:var(--tinta)}
 .sei{margin-top:34px;padding-top:24px;border-top:1px dashed var(--linha)}
 .sei h3{font-size:20px;letter-spacing:-.01em;margin-bottom:14px}
-.sei div{display:flex;flex-wrap:wrap;gap:8px}
+.sei .grupos{display:grid;gap:0}
+.sei .grupos>div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:16px;align-items:baseline;padding:14px 0;border-top:1px dashed var(--linha)}
+.sei .grupos>div:first-child{border-top:0;padding-top:4px}
+.sei .grupos strong{font:500 11px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--terracota);line-height:1.5}
+.sei .chips{display:flex;flex-wrap:wrap;gap:7px}
+.sei .chips span{font-size:14px;padding:6px 12px}
+@media(max-width:560px){.sei .grupos>div{grid-template-columns:minmax(0,1fr);gap:8px}}
 .sei span{font-size:14.5px;padding:8px 14px;border-radius:12px;background:var(--areia);border:1px solid var(--linha)}
 @media(max-width:820px){.sobre .wrap{grid-template-columns:minmax(0,1fr)}.cartao .mao{bottom:-30px}}
 
@@ -251,7 +257,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--sol);outline-offset
 <section class="hero" id="inicio">
   <div class="wrap">
     <div>
-      <span class="selo-txt">Técnico em SST · dev autodidata · Floripa</span>
+      <span class="selo-txt">Técnico em SST · Desenvolvedor · Floripa</span>
       <h1>Ideias que viram<br><span class="sub"><em class="it">coisas reais.</em><sup><a href="#nota" aria-label="Ver nota de rodapé">*</a></sup><svg class="risco" viewBox="0 0 420 24" preserveAspectRatio="none" aria-hidden="true"><path d="M3 15 C 60 4, 110 22, 170 12 S 280 4, 340 13 S 400 16, 417 8"/></svg></span></h1>
       <p class="lead">Oi, eu sou o Heitor. Crio sites e apps que resolvem problemas do dia a dia, com cuidado com quem vai usar e muita vontade de aprender.</p>
       <div class="acoes">
@@ -401,7 +407,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--sol);outline-offset
       <strong>Heitor Senigalia</strong>
       <ul>
         <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Técnico de Segurança do Trabalho formado</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM8 7h6"/></svg>Programação: autodidata, aprendendo na prática</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM8 7h6"/></svg>Sites, apps e automações sob medida</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Entusiasta e aficionado por tecnologia</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Florianópolis/SC</li>
       </ul>
@@ -409,13 +415,18 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--sol);outline-offset
     </aside>
     <div class="texto rv">
       <div class="kicker mono">03 · Sobre mim</div>
-      <h2 id="t-sobre">Aprendi fazendo, <em class="it">e sigo aprendendo.</em></h2>
-      <p class="oi">Oi, eu sou o Heitor. Sou Técnico de Segurança do Trabalho formado, entusiasta e aficionado por tecnologia e, na programação, autodidata. Gosto de transformar problemas do dia a dia em soluções que funcionam.</p>
-      <p>Não tenho formação em programação. Tudo o que está aqui eu aprendi na prática: errando, testando e usando as ferramentas mais modernas, incluindo inteligência artificial, para tirar ideias do papel. Comecei criando ferramentas para facilitar meu próprio trabalho em SST. Foi assim que nasceu o SST Smart, e depois vieram sites e sistemas para outras pessoas.</p>
-      <p>O que eu trago para cada projeto é atenção ao problema real, cuidado com quem vai usar e muita vontade de fazer bem feito. Ainda tenho muito a aprender, e é exatamente isso que me move: cada projeto me ensina algo novo e me deixa melhor para o próximo.</p>
+      <h2 id="t-sobre">Aprendo rápido, <em class="it">entrego de verdade.</em></h2>
+      <p class="oi">Oi, eu sou o Heitor. Sou Técnico de Segurança do Trabalho formado, entusiasta e aficionado por tecnologia, e desenvolvo sites, apps e automações. Gosto de transformar problemas do dia a dia em soluções que funcionam.</p>
+      <p>Meu ponto forte é aprender rápido e na prática: estudo, testo, ajusto e entrego. Uso as ferramentas mais modernas, incluindo inteligência artificial, para ir da ideia ao produto no ar com agilidade. Comecei criando ferramentas para o meu próprio trabalho em SST, e foi assim que nasceu o SST Smart. Hoje desenvolvo sites e sistemas para outros negócios.</p>
+      <p>O que eu trago para cada projeto é atenção ao problema real, cuidado com quem vai usar e muita vontade de fazer bem feito. E não paro de evoluir: cada projeto me ensina algo novo e eleva o nível do próximo.</p>
       <div class="sei">
-        <h3>O que já sei fazer</h3>
-        <div><span>Sites responsivos</span><span>Apps com IA</span><span>Automações com Google Planilhas, Drive e Apps Script</span><span>Geração de PDF</span><span>Assinatura na tela</span><span>Sistemas com LGPD em mente</span></div>
+        <h3>O que eu faço na prática</h3>
+        <div class="grupos">
+          <div><strong>Interface e produto</strong><div class="chips"><span>Sites e landing pages responsivos</span><span>Design de interface (UI/UX)</span><span>Identidade visual e guia de estilo</span><span>Protótipo visual antes de construir</span></div></div>
+          <div><strong>Sistemas e automação</strong><div class="chips"><span>Google Apps Script</span><span>Planilhas e Drive como banco de dados</span><span>Login com Google</span><span>Painéis administrativos</span><span>Geração de PDF</span><span>Assinatura digital na tela</span></div></div>
+          <div><strong>Inteligência artificial</strong><div class="chips"><span>Análise de imagens com IA</span><span>Assistentes com IA</span><span>Desenvolvimento acelerado com IA</span></div></div>
+          <div><strong>Publicação e qualidade</strong><div class="chips"><span>Git e GitHub</span><span>Hospedagem e domínio próprio</span><span>SEO e prévia de compartilhamento</span><span>Sites em PT, EN e ES</span><span>Integração com WhatsApp</span><span>LGPD e segurança</span></div></div>
+        </div>
       </div>
     </div>
   </div>
