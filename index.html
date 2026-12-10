@@ -83,7 +83,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--sol);outline-offset
 @keyframes desenha{to{stroke-dashoffset:0}}
 .hero p.lead{font-size:clamp(18px,1.6vw,20px);color:var(--tinta-2);max-width:29em;margin:26px 0 30px}
 .acoes{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
-.acoes .mao{font-size:23px;color:var(--tinta-3);transform:rotate(-3deg);margin-left:4px}
+.acoes .mao{flex-basis:100%;font-size:23px;color:var(--tinta-3);transform:rotate(-3deg);transform-origin:left;margin:-2px 0 0 52px}
 
 .vitrine{position:relative;aspect-ratio:520/480}
 .cortes{position:absolute;inset:-14px;width:calc(100% + 28px);height:calc(100% + 28px);pointer-events:none}
@@ -264,7 +264,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--sol);outline-offset
       <div class="acoes">
         <a class="btn btn-cheio" href="#projetos">Ver projetos →</a>
         <a class="btn btn-linha" href="#sobre">Minha história</a>
-        <span class="mao" aria-hidden="true">← comece por aqui</span>
+        <span class="mao" aria-hidden="true">↑ comece por aqui</span>
       </div>
     </div>
     <div class="vitrine" role="img" aria-label="Colagem com telas reais: site Super Hero Clean, catálogo Sabores MSA e o app SST Smart no celular">
